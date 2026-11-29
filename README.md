@@ -4,7 +4,7 @@ A minimal dark stylized terminal setup for **Kitty**, **Starship**, and **Fastfe
 
 ## What's Included
 
-- **Kitty (`kitty.conf` + `talulah.conf`)**: **Talulah2 Evolved** dark stylized palette (`#0d0d0d` soot, `#d1c9ab` parchment, crimson/ember/icon-gold accents), `0.85` translucent glass, beam cursor with ember trail, top angled ember powerline tabs (`01 · title`), `Zed Mono` + `Symbols Nerd Font Mono` `symbol_map`, and a crisp 2K full-height Snowfield right-edge overlay (`assets/talulah_snowfield.png`, `alpha 0.10`).
+- **Kitty (`kitty.conf` + `talulah.conf`)**: **Talulah2 Evolved** dark stylized palette (`#0d0d0d` soot, `#d1c9ab` parchment, crimson/ember/icon-gold accents), borderless Wayland frame (`hide_window_decorations yes`), `0.92` smoked-glass transparency, beam cursor with ember trail, top angled ember powerline tabs (`01 · title`), `Zed Mono` + `Symbols Nerd Font Mono` `symbol_map`, and a crisp 2K full-height Snowfield right-edge overlay (`assets/talulah_snowfield.png`, `alpha 0.10`).
 - **Starship (`starship.toml`)**: Single-line inline banners — Deep Rust directory, Wartime Olive git (`│` divider + spaced gold counters), inline Charred Crimson exit status & soot duration, Kitty GPU-native `▓▒░` Ash Dither transitions, and ember/crimson `›` prompt glyph.
 - **Fastfetch (`fastfetch.jsonc`)**: Inline `kitty-direct` **Pure Birch & Ember** Reunion emblem (`assets/reunion_emblem.png`, `14 × 11` cells), Ember & Gold clean hairline header, 12 aligned editorial text fields, discrete GPU filter, and live bright ANSI `●` palette circles.
 
@@ -68,5 +68,6 @@ fastfetch --config "$PWD/fastfetch.jsonc" --kitty-direct "$PWD/assets/reunion_em
 
 ## Notes for Other Machines
 
+- **Borderless Kitty on GNOME**: `hide_window_decorations yes` strips GNOME Wayland's square CSD header. Hold **`Super` + Left-Drag** to move windows, **`Super` + Up/Left/Right** to maximize/tile, and **`Ctrl+Shift+A` → `1`/`M`/`L`/`D`** to adjust opacity on the fly.
 - **Display scaling**: `kitty.conf` defaults to `font_size 15.0` (tuned for a `2560 × 1440` monitor). On a `1080p` laptop screen, `12.0`–`13.0` is usually a comfortable fit.
 - **Integrated-only GPUs (laptops)**: `fastfetch.jsonc` filters out integrated GPUs (`"hideType": "integrated"`) on dual-GPU desktops. Remove that line if you want an integrated GPU displayed on a laptop.
