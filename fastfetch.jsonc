@@ -1,0 +1,111 @@
+// ==============================================================================
+// TalulahTerm — Fastfetch Config (Phase 4 · Staged)
+// Reunion Movement (Pure Birch & Ember) + Editorial Text (Ember & Gold)
+//
+// Test staged config safely in Kitty without touching ~/.config/fastfetch/:
+//   fastfetch --config /home/grdesktop/Documents/ai/TalulahTerm/fastfetch.jsonc \
+//             --kitty-direct /home/grdesktop/Documents/ai/TalulahTerm/assets/reunion_emblem.png
+//
+// Install once happy:
+//   mkdir -p ~/.config/fastfetch
+//   cp /home/grdesktop/Documents/ai/TalulahTerm/fastfetch.jsonc ~/.config/fastfetch/config.jsonc
+//   cp /home/grdesktop/Documents/ai/TalulahTerm/assets/reunion_emblem.png ~/.config/fastfetch/reunion_emblem.png
+// ==============================================================================
+{
+    "$schema": "https://github.com/fastfetch-cli/fastfetch/raw/dev/doc/json_schema.json",
+    "logo": {
+        "type": "kitty-direct",
+        "source": "~/.config/fastfetch/reunion_emblem.png",
+        "width": 14,
+        "height": 11,
+        "padding": {
+            "top": 1,
+            "left": 2,
+            "right": 4
+        }
+    },
+    "display": {
+        "separator": " │ ",
+        "color": {
+            "keys": "1;38;2;240;191;24",
+            "separator": "38;2;110;104;88",
+            "output": "38;2;237;234;224"
+        }
+    },
+    "modules": [
+        {
+            "type": "title",
+            "color": {
+                "user": "1;38;2;223;102;41",
+                "at": "38;2;132;137;127",
+                "host": "1;38;2;240;191;24"
+            }
+        },
+        {
+            "type": "custom",
+            "format": "{#38;2;178;148;24}────────────────────────────{#}"
+        },
+        {
+            "type": "os",
+            "key": "OS       ",
+            "format": "{pretty-name}"
+        },
+        {
+            "type": "kernel",
+            "key": "Kernel   ",
+            "format": "{sysname} {release}"
+        },
+        {
+            "type": "de",
+            "key": "Desktop  ",
+            "format": "{pretty-name} {version}"
+        },
+        {
+            "type": "terminal",
+            "key": "Terminal "
+        },
+        {
+            "type": "terminalfont",
+            "key": "Font     "
+        },
+        {
+            "type": "shell",
+            "key": "Shell    "
+        },
+        {
+            "type": "display",
+            "key": "Display  ",
+            "compactType": "original-with-refresh-rate"
+        },
+        {
+            "type": "cpu",
+            "key": "CPU      ",
+            "format": "{name} ({cores-logical})"
+        },
+        {
+            "type": "gpu",
+            "key": "GPU      ",
+            "hideType": "integrated",
+            "format": "{name}"
+        },
+        {
+            "type": "memory",
+            "key": "Memory   "
+        },
+        {
+            "type": "disk",
+            "key": "Disk     ",
+            "folders": "/",
+            "format": "{size-used} / {size-total} ({size-percentage}) - {filesystem}"
+        },
+        {
+            "type": "uptime",
+            "key": "Uptime   "
+        },
+        "break",
+        {
+            "type": "custom",
+            "format": "{#90}●  {#91}●  {#92}●  {#93}●  {#94}●  {#95}●  {#96}●  {#97}●{#}"
+        }
+    ]
+}

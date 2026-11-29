@@ -1,0 +1,56 @@
+# ==============================================================================
+# Talulah — Cinders of Snow (Starship 1.24.2 · Clean Ash Dither Banners)
+# Deep Rust (#8f380e) · Wartime Olive (#3d5724) · Charred Crimson (#7a1c19)
+# Ash Dither Joins & Transparent Fade Endcap (▓▒░) · Single-Line Inline
+#
+# Test safely without touching ~/.config/starship.toml:
+#   STARSHIP_CONFIG=/home/grdesktop/Documents/ai/TalulahTerm/starship.toml bash --rcfile <(cat ~/.bashrc; echo 'eval "$(starship init bash)"')
+# ==============================================================================
+
+"$schema" = 'https://starship.rs/config-schema.json'
+
+add_newline = true
+
+# Dynamic fg:prev_bg ensures the trailing Ash Dither (▓▒░) fades seamlessly
+# from whichever banner was last directly into Kitty's 0.85 sheer glass!
+format = "$directory$git_branch$git_status$status$cmd_duration[▓▒░](fg:prev_bg) $character"
+
+[directory]
+style = "bold bg:#8f380e fg:#f2eee4"
+truncation_length = 3
+truncation_symbol = "…/"
+format = "[  $path  ]($style)"
+
+[git_branch]
+symbol = "\uE0A0  "
+style = "bg:#3d5724 fg:#f2eee4"
+format = "[▓▒░](fg:prev_bg bg:#3d5724)[  $symbol$branch  ]($style)"
+
+[git_status]
+style = "bg:#3d5724 fg:#f0bf18"
+format = "([│  ](bg:#3d5724 fg:#a8ba96)[$all_status$ahead_behind]($style))"
+conflicted = "=$count  "
+ahead = "↑$count  "
+behind = "↓$count  "
+diverged = "↑$ahead_count ↓$behind_count  "
+up_to_date = ""
+untracked = "?$count  "
+stashed = "*$count  "
+modified = "!$count  "
+staged = "+$count  "
+renamed = "»$count  "
+deleted = "✘$count  "
+
+[status]
+disabled = false
+style = "bold bg:#7a1c19 fg:#f2eee4"
+format = "[▓▒░](fg:prev_bg bg:#7a1c19)[  ✗ $status  ]($style)"
+
+[cmd_duration]
+min_time = 1000
+style = "bg:#242220 fg:#d1c9ab"
+format = "[▓▒░](fg:prev_bg bg:#242220)[  $duration  ]($style)"
+
+[character]
+success_symbol = "[›](bold fg:#df6629)"
+error_symbol = "[›](bold fg:#f24432)"

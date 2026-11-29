@@ -1,0 +1,22 @@
+# Local reference media & working art files (too large / non-redistributable)
+*.webm
+*.kra
+*.af
+*.zip
+Screenshot_*.png
+talulah color sample.png
+terminal.png
+package-lock.json
+
+# Local HTML preview studios, candidate mockups, and planning/agent docs
+*.html
+mockups/
+ROADMAP.md
+AGENTS.md
+Notes.md
+Talulah2.ini
+
+# OS / editor noise
+.DS_Store
+*~
+*.swp
