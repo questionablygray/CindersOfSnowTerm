@@ -1,0 +1,89 @@
+# ==============================================================================
+# Talulah — Cinders of Snow (Время, в путь!)
+# Stylized Dark Alacritty Theme + Chrome ("Talulah2 Evolved" + Ember Accent)
+# Ported from talulah.conf for Alacritty 0.14+ (TOML)
+# ==============================================================================
+
+[colors]
+draw_bold_text_with_bright_colors = false
+
+# --- Core Surfaces ---
+[colors.primary]
+background        = "#0d0d0d"
+foreground        = "#d1c9ab"
+dim_foreground    = "#84897f"
+bright_foreground = "#edeae0"
+
+[colors.selection]
+text              = "#e1dece"
+background        = "#696449"
+
+# --- Cursor & Vi-Mode Accent ---
+[colors.cursor]
+text              = "#0d0d0d"
+cursor            = "#e0ddcf"
+
+[colors.vi_mode_cursor]
+text              = "#0d0d0d"
+cursor            = "#df6629"
+
+# --- Search, URL Hints & Footer Chrome ---
+[colors.search.matches]
+foreground        = "#e1dece"
+background        = "#696449"
+
+[colors.search.focused_match]
+foreground        = "#0d0d0d"
+background        = "#df6629"
+
+[colors.hints.start]
+foreground        = "#0d0d0d"
+background        = "#ff8500"
+
+[colors.hints.end]
+foreground        = "#e1dece"
+background        = "#915556"
+
+[colors.line_indicator]
+foreground        = "#d1c9ab"
+background        = "#1d1c1b"
+
+[colors.footer_bar]
+foreground        = "#0d0d0d"
+background        = "#df6629"
+
+# --- Visual Bell (disabled by default; set duration > 0 to enable crimson flash) ---
+[bell]
+animation         = "EaseOutExpo"
+duration          = 0
+color             = "#d21614"
+
+# --- ANSI Regular (0–7: Smoldering / Antique) ---
+# black:   Cool soot ash          red:     Talulah crimson
+# green:   Folk-motif teal        yellow:  Antique icon gold
+# blue:    Burnt bronze-amber     magenta: Scorched wine-crimson
+# cyan:    Ursus dusk slate       white:   Aged parchment
+[colors.normal]
+black             = "#5f5f66"
+red               = "#d21614"
+green             = "#29ad84"
+yellow            = "#b29418"
+blue              = "#b57a23"
+magenta           = "#ac3e39"
+cyan              = "#595d7c"
+white             = "#d1c9ab"
+
+# --- ANSI Bright (8–15: Ignited / Firelit) ---
+# black:   Sage ash               red:     Blazing vermilion
+# green:   Luminous jade-teal     yellow:  Radiant crown gold
+# blue:    Glowing ember orange   magenta: Firelight blush-rose
+# cyan:    Winter silver-slate    white:   Birch snow ivory
+[colors.bright]
+black             = "#84897f"
+red               = "#f24432"
+green             = "#4ad1a3"
+yellow            = "#f0bf18"
+blue              = "#df6629"
+magenta           = "#f5c9cd"
+cyan              = "#858bb0"
+white             = "#edeae0"

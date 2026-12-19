@@ -1,0 +1,66 @@
+# ==============================================================================
+# Minimal Alacritty Configuration — Talulah (Windows / Cross-Platform Port)
+# Tested for Alacritty 0.14+ / 0.15+ / 0.16+ (TOML)
+#
+# Install on Windows (PowerShell):
+#   New-Item -ItemType Directory -Force "$env:APPDATA\alacritty" | Out-Null
+#   Copy-Item alacritty\alacritty.toml, alacritty\talulah.toml "$env:APPDATA\alacritty\"
+# ==============================================================================
+
+[general]
+# Resolves relative to this file (%APPDATA%\alacritty\talulah.toml on Windows)
+import             = ["talulah.toml"]
+live_config_reload = true
+
+# --- Window Chrome & Smoked-Glass Transparency ---
+[window]
+padding                   = { x = 6, y = 6 }
+dynamic_padding           = true
+decorations               = "Full"
+decorations_theme_variant = "Dark"
+opacity                   = 0.92
+# Set blur = true on Windows 11 if you want Acrylic/Mica blur behind the glass
+blur                      = false
+title                     = "TalulahTerm"
+dynamic_title             = true
+
+[scrolling]
+history = 10000
+
+# --- Typography & Nerd Fonts ---
+# Alacritty on Windows uses DirectWrite (no symbol_map fallback), so install the
+# pre-patched "ZedMono Nerd Font" from ryanoasis/nerd-fonts (works per-user on
+# Windows 10/11 without admin rights). Switch family to "ZedMono Nerd Font Mono"
+# if you prefer strictly single-cell icons.
+[font]
+size                = 13.0   # Starting point for 4K @ 150% scaling — tune live!
+builtin_box_drawing = true   # Keeps Starship ▓▒░ Ash Dither & │ dividers crisp
+
+[font.normal]
+family = "ZedMono Nerd Font"
+style  = "Regular"
+
+[font.bold]
+family = "ZedMono Nerd Font"
+style  = "Bold"
+
+[font.italic]
+family = "ZedMono Nerd Font"
+style  = "Italic"
+
+[font.bold_italic]
+family = "ZedMono Nerd Font"
+style  = "Bold Italic"
+
+# --- Beam Cursor ---
+[cursor]
+style            = { shape = "Beam", blinking = "Off" }
+vi_mode_style    = { shape = "Block", blinking = "Off" }
+unfocused_hollow = true
+thickness        = 0.15
+
+# --- Optional: Override Default Windows Shell ---
+# Uncomment if you ever want to launch PowerShell 7, Git Bash, or WSL directly:
+# [terminal.shell]
+# program = "pwsh.exe"
+# args    = ["-NoLogo"]
