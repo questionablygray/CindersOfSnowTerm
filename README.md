@@ -2,6 +2,8 @@
 
 A minimal dark stylized terminal setup for **Kitty**, **Alacritty** (Windows / cross-platform port), **Starship**, and **Fastfetch** inspired by *Arknights* — Talulah / 7.5th Anniversary (*Время, в путь!* / *Cinders of Snow*).
 
+![TalulahTerm Preview — Kitty, Starship, and Fastfetch](assets/preview.png)
+
 ## What's Included
 
 - **Kitty (`kitty.conf` + `talulah.conf`)**: **Talulah2 Evolved** dark stylized palette (`#0d0d0d` soot, `#d1c9ab` parchment, crimson/ember/icon-gold accents), borderless Wayland frame (`hide_window_decorations yes`), `0.92` smoked-glass transparency, beam cursor with ember trail, top angled ember powerline tabs (`01 · title`), `Zed Mono` + `Symbols Nerd Font Mono` `symbol_map`, and a crisp 2K full-height Snowfield right-edge overlay (`assets/talulah_snowfield.png`, `alpha 0.10`).
